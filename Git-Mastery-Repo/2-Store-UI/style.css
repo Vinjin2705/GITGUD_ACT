@@ -1,0 +1,91 @@
+/* --- Modern Base Styling --- */
+:root {
+    --text-color: #333333;
+    --bg-color: #eef2f5;
+    --card-bg: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* --- Professional Product Card --- */
+.product-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    padding: 35px;
+    width: 420px;
+    text-align: left;
+    border-top: 5px solid #2c3e50;
+}
+
+.product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.product-header h2 {
+    margin: 0;
+    color: var(--text-color);
+    font-size: 22px;
+}
+
+.badge {
+    background-color: #ff9800;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.description {
+    color: #666;
+    line-height: 1.6;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: 800;
+    color: #2c3e50;
+    margin: 20px 0;
+}
+
+.checkout-section {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+/* =================================================================== */
+/* VS CODE DEMO 3 TARGET: This is the class that will cause the merge conflict */
+/* =================================================================== */
+.buy-btn {
+    background-color: blue;
+    color: white;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.buy-btn:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
